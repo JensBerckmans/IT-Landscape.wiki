@@ -40,6 +40,18 @@ Daarna krijg je dit scherm te zien en als je nog geen account hebt maak je er 1'
 Als je bent ingelogd krijg je de 'homepagina' van Docker te zien.
 ![image](https://github.com/user-attachments/assets/e3295e5b-db31-4e41-829f-704a1bda60fb)
 
+Als volgende ga je kijken welke versie je hebt, dit doe je door een command in te geven in de command prompt. Die open je door op de Windows knop + R in te drukken, eerst krijg je nog een klein venstertje te zien daar typ je 'cmd' en vervolgens druk je op 'ok'.
+
+![image](https://github.com/user-attachments/assets/64f6b0c5-4a71-4a72-a220-9bf809e9097c)
+
+
+als dit gedaan is komt de command prompt tevoorschijn dit ziet er ongeveer zo uit.
+![image](https://github.com/user-attachments/assets/e162c610-6c72-4d0b-918e-23992eccd948)
+
+
+
+
+
 
 
 
