@@ -28,6 +28,11 @@ Als je op 'OK' hebt gedrukt wordt Docker geïnstalleerd en zie je dit scherm zoa
 
 ![image](https://github.com/user-attachments/assets/14380de2-7e15-4b70-b5be-34ec30636c93)
 
+Daarna als Docker geïnstalleerd is dan druk je op de knop 'Close'.
+![image](https://github.com/user-attachments/assets/a58dc664-b428-4e93-8bfd-83557807298d)
+
+
+
 
 
 
