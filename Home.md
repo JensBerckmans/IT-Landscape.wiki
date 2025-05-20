@@ -40,16 +40,50 @@ Daarna krijg je dit scherm te zien en als je nog geen account hebt maak je er 1'
 Als je bent ingelogd krijg je de 'homepagina' van Docker te zien.
 ![image](https://github.com/user-attachments/assets/e3295e5b-db31-4e41-829f-704a1bda60fb)
 
-Als volgende ga je kijken welke versie je hebt om te zien of Docker goed geïnstalleerd is, dit doe je door een command in te geven in de command prompt. Die open je door op de Windows knop + R in te drukken, eerst krijg je nog een klein venstertje te zien daar typ je 'cmd' en vervolgens druk je op 'ok'.
+
+
+Enkele basiscommando’s:
+
+Als volgende ga je kijken welke versie je hebt op je laptop, dit doe je door een commando in te geven in de command prompt. Die open je door op de Windows knop + R in te drukken, eerst krijg je nog een klein venstertje te zien daar typ je 'cmd' en vervolgens druk je op 'ok'.
 
 ![image](https://github.com/user-attachments/assets/64f6b0c5-4a71-4a72-a220-9bf809e9097c)
-
 
 Als dit gedaan is komt de command prompt tevoorschijn dit ziet er ongeveer zo uit.
 ![image](https://github.com/user-attachments/assets/e162c610-6c72-4d0b-918e-23992eccd948)
 
 En dan om natuurlijk de versie te zien voor je deze command in: docker --version. Als je dit hebt getypt druk je op enter en zie je dit.
 ![image](https://github.com/user-attachments/assets/993c476d-37d9-481f-9033-dbab30067f8d)
+
+Dan heb ik nog enkele ander basiscommando's zoals: 'docker run hello-world'. Deze start een testcontainer om te checken of Docker goed werkt. Docker downloadt dan ook automatisch de 'hello-world image' als je deze nog niet had.
+![image](https://github.com/user-attachments/assets/8254cbb7-443b-4983-abed-1b8a70d777f9)
+
+Het volgende commando is: 'docker pull ubuntu'. Deze downloadt de officiële "Ubuntu image" van Docker Hub naar je computer. Je kunt ook een specifieke versie downloaden met dit commando: 'docker pull ubuntu:20.04'.
+![image](https://github.com/user-attachments/assets/68ca67a4-7a30-463b-847f-daa2b2b5c776)
+
+Het derde commando is: 'docker ps -a'. Dit toont alle containers op je systeem, dus ook de gestopte. en als je dit commando gebruikt: 'docker ps -aq' dan toont het commando prompt alleen de ID's van de containers.
+![image](https://github.com/user-attachments/assets/fd878fd8-6578-4ad2-9ba4-2784f5cc7ea8)
+
+Het vierde commando is: 'docker images'. Dit toont een lijst van alle images die je lokaal hebt opgeslagen.
+![image](https://github.com/user-attachments/assets/8db55eaf-dd77-49cb-bfd6-03873139da5f)
+
+Het vijfde commando is: 'docker run -it ubuntu bash'. Dit commando start een Ubuntu-container interactief met een Bash-terminal, dit zie je in het home menu van je Docker desktop. Je kunt ook zien of de container actief is door het groene bolletje links van de naam van de container (de 'I' houdt de standaardinvoer open, de 'T' maakt een terminal aan en de 'bash' opent de bash-shell binnenin de container).
+![image](https://github.com/user-attachments/assets/4611f994-5949-49d0-b186-ee17cf98d223)
+
+En het zesde commando is: 'docker stop <container_id>'. Dit stopt een draaiende container dan gaat het groene bolletje uit. En als je niet weet wat je container_id is dan voor je dit commando uit: 'docker ps -a'.
+![image](https://github.com/user-attachments/assets/07e09aa2-8783-4d87-a2a8-6c62b2729211)
+![image](https://github.com/user-attachments/assets/54c0717b-bbaf-4c76-917f-4ad151b63a0b)
+
+Het laatste commando is: 'docker rm <container_id>'. En dit verwijdert een gestopte container van je systeem.
+![image](https://github.com/user-attachments/assets/c0754c57-be06-44a8-b30d-a753857aa21f)
+
+
+
+
+
+
+
+
+
 
 
 
