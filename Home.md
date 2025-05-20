@@ -1,16 +1,16 @@
 Wat is Docker?
 
-Met Docker kun je jouw app of project in een soort ‘doosje’ steken. Dat houdt het in een enkel bestand met al de benodigde bestanden en instellingen inbegrepen. Het maakt niet uit of je het op je eigen laptop draait of op een andere computer, het werkt overal hetzelfde. Dit is de oplossing voor “Bij mij werkt het wel.”
+Met Docker kun je jouw app of project in een soort ‘doosje’ stoppen. Dat doosje bevat alles wat nodig is om het te laten werken: bestanden, instellingen, en afhankelijkheden. Het maakt niet uit of je het op je eigen laptop gebruikt of op een andere computer het werkt overal hetzelfde. Zo voorkom je het bekende probleem: "Maar bij mij werkt het wel."
 
 
 voordelen:
 - Je project werkt bij iedereen hetzelfde, of je het nu op je eigen laptop of op een server draait of bij iemand anders.
 
-- Containers zijn licht en snel veel minder problemen dan met zware programma’s of andere virtuele machines.
+- Containers zijn licht en starten snel op veel minder problemen dan met zware programma’s of andere virtuele machines.
 
-- Je hoeft je computer niet opnieuw in te stellen om iets nieuws uit te proberen of om iets te configureren.
+- Je hoeft je computer niet opnieuw in te stellen om iets nieuws uit te proberen.
 
-- Handig als je in een groep werkt, want iedereen kan makkelijk met exact dezelfde setup werken.
+- Handig als je in een groep/team werkt, want iedereen kan makkelijk met exact dezelfde setup werken.
 
 
 Installatie-instructies:
@@ -30,6 +30,15 @@ Als je op 'OK' hebt gedrukt wordt Docker geïnstalleerd en zie je dit scherm zoa
 
 Daarna als Docker geïnstalleerd is dan druk je op de knop 'Close'.
 ![image](https://github.com/user-attachments/assets/a58dc664-b428-4e93-8bfd-83557807298d)
+
+Bij de eerste keer opstarten krijg je volgend scherm te zien en druk je op 'Accept'.
+![image](https://github.com/user-attachments/assets/d0193ade-a590-4ef0-b49a-bbd411be109f)
+
+Daarna krijg je dit scherm te zien en als je nog geen account hebt maak je er 1'tje als je er al 1 hebt dan log je gewoon in.
+![image](https://github.com/user-attachments/assets/812bda7e-3d49-40fc-a2b4-b9f27135e4f2)
+
+Als je bent ingelogd krijg je de 'homepagina' van Docker te zien.
+![image](https://github.com/user-attachments/assets/e3295e5b-db31-4e41-829f-704a1bda60fb)
 
 
 
