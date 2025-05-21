@@ -78,20 +78,3 @@ Het laatste commando is: 'docker rm <container_id>'. En dit verwijdert een gesto
 
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
