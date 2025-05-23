@@ -77,4 +77,9 @@ Het laatste commando is: 'docker rm <container_id>'. En dit verwijdert een gesto
 ![image](https://github.com/user-attachments/assets/c0754c57-be06-44a8-b30d-a753857aa21f)
 
 
+# Wat is een Dockerfile?
+
+
+
+
 
