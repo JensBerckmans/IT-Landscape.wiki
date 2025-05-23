@@ -1,9 +1,9 @@
-Wat is Docker?
+# Wat is Docker?
 
 Met Docker kun je jouw app of project in een soort ‘doosje’ stoppen. Dat doosje bevat alles wat nodig is om het te laten werken: bestanden, instellingen, en afhankelijkheden. Het maakt niet uit of je het op je eigen laptop gebruikt of op een andere computer het werkt overal hetzelfde. Zo voorkom je het bekende probleem: "Maar bij mij werkt het wel."
 
 
-voordelen:
+# Voordelen van Docker:
 - Je project werkt bij iedereen hetzelfde, of je het nu op je eigen laptop of op een server draait of bij iemand anders.
 
 - Containers zijn licht en starten snel op veel minder problemen dan met zware programma’s of andere virtuele machines.
@@ -13,7 +13,7 @@ voordelen:
 - Handig als je in een groep/team werkt, want iedereen kan makkelijk met exact dezelfde setup werken.
 
 
-Installatie-instructies:
+# Installatie-instructies:
 
 Installeer Docker op je computer dit kun je doen bij het volgen van deze link: https://www.docker.com/products/docker-desktop/ en vervolgens druk je op de knop: "Download Docker Desktop".
 ![image](https://github.com/user-attachments/assets/b9538bff-d14b-4648-9f2f-94adca958790)
@@ -42,7 +42,7 @@ Als je bent ingelogd krijg je de 'homepagina' van Docker te zien.
 
 
 
-Enkele basiscommando’s:
+# Enkele basiscommando’s:
 
 Als volgende ga je kijken welke versie je hebt op je laptop, dit doe je door een commando in te geven in de command prompt. Die open je door op de Windows knop + R in te drukken, eerst krijg je nog een klein venstertje te zien daar typ je 'cmd' en vervolgens druk je op 'ok'.
 
