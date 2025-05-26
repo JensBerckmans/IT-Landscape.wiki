@@ -16,7 +16,13 @@ Gutenberg Editor (Blok Editor): De [Block Editor](https://wordpress.org/gutenber
 
 ### 2.2) Achterliggende programmeertalen.
 
-- PHP
-- My-SQL database
+- PHP: Het contentmanagementsysteem WordPress maakt gebruik van deze programmeertaal als Back-end.
+- My-SQL database: Alle content wordt opgeslagen in deze programmeertaal als database.
+- HTML, CSS, JS: Voor de structuur van de frontend wordt HTML gebruikt, CSS voor de stijl en JavaScript voor de interactieve functies.
+
+### 2.3) populaire websites die gebruik maken van WordPress
+
+
+
 
 
