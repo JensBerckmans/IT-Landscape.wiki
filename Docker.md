@@ -136,11 +136,14 @@ Vervolgens typ je dit in jouw lege docker-compose bestand:
     - volumes:
       - ./index.html:/usr/share/nginx/html/index.html
 
-Dit zorgt ervoor dat er een Docker Compose wordt opgestart op basis van een nginx:alpine (webserver), de poort 8080 word aan je computer gekoppeld zodat als je volgende stap uitvoert dit kunt zien op je localhost, en de volumes zorgt ervoor wat er in je index.html getypt word dat dit gekoppeld word aan je container en je dit dus ook op je localhost pagina kunt zien.
-![image](https://github.com/user-attachments/assets/465f7e06-8e0b-4906-9fb1-392d27baf51d)
+Dit zorgt ervoor dat er een Docker Compose wordt opgestart op basis van een nginx:alpine (webserver), de poort 8080 word aan je computer gekoppeld zodat als je volgende stap uitvoert dit kunt zien op je localhost, en de volumes zorgt ervoor dat je index.html gekoppeld word aan de container.
+![image](https://github.com/user-attachments/assets/4a9db286-7a2c-4ce7-a4dc-801bbb80e39f)
+
+en dan de laatste stap om te zien of je Docker Compose werkt doe je "docker-compose up". daarna word er iets uitgevoerd in je terminal als dit goed is gegaan kun je in je browser vanboven "localhost:8080" uitvoeren.
+![image](https://github.com/user-attachments/assets/b1088a88-b56e-4ffe-9fbf-8d70b48908bc)
+![image](https://github.com/user-attachments/assets/4d7ebbfb-b982-4129-81c2-8e4b197b2c29)
 
 
-en dan de laatste stap om te zien of je Docker Compose werkt doe je "docker-compose up".
 
 
 
