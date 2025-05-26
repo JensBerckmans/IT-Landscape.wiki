@@ -22,6 +22,10 @@ Gutenberg Editor (Blok Editor): De [Block Editor](https://wordpress.org/gutenber
 
 ### 2.3) populaire websites die gebruik maken van WordPress
 
+- NASA
+- Spotify
+
+
 
 
 
