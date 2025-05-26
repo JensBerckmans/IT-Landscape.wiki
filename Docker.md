@@ -120,6 +120,23 @@ het word vaak gebruikt met bijvoorbeeld:
 - Een Python-script draaien samen met een database
 - Een klein project met een frontend en backend die samen moeten werken
 
+# Voorbeeld van een Docker Compose bestand, met uitleg wat er aangemaakt wordt.
+
+eerst ga je terug je terminal openen en gebruik je terug 'CMD' als jouw terminal dan typ je hierin: "echo. > docker-compose.yml" om een docker-compose bestand aan te maken.
+![image](https://github.com/user-attachments/assets/4398f3ef-5bb1-4c02-ab89-05dc18cf4692)
+
+Vervolgens typ je dit in jouw lege docker-compose bestand:
+
+- version: "3"
+- nginx:
+  - image: nginx:alpine
+  - ports:
+    - - "8080:80"
+  - volumes:
+    - - ./index.html:/usr/share/nginx/html/index.html
+
+
+
 
 
 
