@@ -1,0 +1,1 @@
+https://dev.to/dera2024/deploying-a-static-website-with-docker-and-nginx-518g?
