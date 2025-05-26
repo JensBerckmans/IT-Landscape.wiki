@@ -9,3 +9,5 @@ wat is dockercompose? https://www.youtube.com/watch?v=f3xb7kt_dH4
 https://www.youtube.com/watch?v=0tnBU4Ywqmg voor de inhoud van de docker compose
 
 https://www.combell.com/nl/blog/wat-is-wordpress/ uitleg welke cms ik heb gebruikt wat dat die inhoud.
+
+https://developer.wordpress.org/block-editor/ uitleg over een editor van mijn CMS
