@@ -79,6 +79,7 @@ Het laatste commando is: 'docker rm <container_id>'. En dit verwijdert een gesto
 
 # Wat is een Dockerfile?
 
+Een Dockerfile is een tekstdocument met instructies voor het bouwen van een Docker image. Het beschrijft stap voor stap je nodig hebt om een "container" op te zetten. En zo kun je je project altijd op dezelfde manier op starten zonder dat er iets veranderd als je het op een andere computer zou opstarten.
 
 
 # Aanmaken van een Dockerfile.
@@ -89,6 +90,15 @@ Eerst start je met een nieuw mapje aan te maken tussen je bestanden. En als volg
 
 Daarna open je, je Visual Studio Code en open je de folder die je zojuist hebt aangemaakt. Als je dit gedaan hebt maak je een 'index.html' file om te starten.
 ![Schermafbeelding 2025-05-26 111847](https://github.com/user-attachments/assets/cdf49881-95dc-4d3e-aad2-6976771457c1)
+
+Als volgende open je een terminal in je 'VS code' als je dit gedaan hebt selecteer je bijvoorbeeld 'CMD' oftewel het commando prompt.
+![image](https://github.com/user-attachments/assets/2df74a95-9cfe-4f87-b937-e0b01df93e8b)
+
+Daarna typ je in de terminal "echo. > Dockerfile" dit zorgt ervoor dat er een lege 'Dockerfile' wordt aangemaakt.
+![image](https://github.com/user-attachments/assets/6a5383e1-ae0e-42be-bf27-ebd0177b3ffb)
+
+
+
 
 
 
