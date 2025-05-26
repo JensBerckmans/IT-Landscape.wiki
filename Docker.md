@@ -116,9 +116,9 @@ Dit maakt het veel eenvoudiger om projecten te beheren die bijvoorbeeld bestaan 
 
 het word vaak gebruikt met bijvoorbeeld:
 
-- Het hosten van een website via Nginx
-- Het draaien van een Python-project met afhankelijkheden
-- Het opzetten van een volledige webapplicatie met frontend, backend en database
+- Een simpele website tonen via een Nginx-webserver
+- Een Python-script draaien samen met een database
+- Een klein project met een frontend en backend die samen moeten werken
 
 
 
