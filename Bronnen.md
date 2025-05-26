@@ -14,6 +14,6 @@ https://developer.wordpress.org/block-editor/ uitleg over een editor van mijn CM
 
 https://teammade.be/wat-en-waarom-wordpress/  voor de achterliggende programmeertalen van mijn CMS (WordPress).
 
-https://wordpress.org/showcase/ bekende websites gemaakt met WordPress NASA
+https://wordpress.org/showcase/nasa/ bekende websites gemaakt met WordPress NASA
 
 https://wordpress.org/showcase/for-the-record-spotify/ bekende websites gemaakt met WordPress Spotify
