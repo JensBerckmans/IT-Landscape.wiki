@@ -5,3 +5,5 @@ foto op de homepagina met ai gegenereerd
 wat is docker: https://www.youtube.com/watch?v=_dfLOzuIg2o&t=70s
 
 wat is dockercompose? https://www.youtube.com/watch?v=f3xb7kt_dH4
+
+https://www.youtube.com/watch?v=0tnBU4Ywqmg voor de inhoud van de docker compose
