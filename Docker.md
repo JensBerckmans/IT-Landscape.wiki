@@ -108,6 +108,11 @@ Dit zorgt ervoor dat er een container wordt aangemaakt op port:8080 die verbonde
 ![image](https://github.com/user-attachments/assets/e0af44b0-f55a-48ae-9578-1387d4c62594)
 
 
+# Wat is een Docker compose?
+
+
+
+
 
 
 
