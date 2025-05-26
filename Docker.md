@@ -108,9 +108,19 @@ Dit zorgt ervoor dat er een container wordt aangemaakt op port:8080 die verbonde
 ![image](https://github.com/user-attachments/assets/e0af44b0-f55a-48ae-9578-1387d4c62594)
 
 
-# Wat is een Docker compose?
+# Wat is een Docker Compose?
 
-Docker compose is een hulpmiddel waarmee ontwikkelaars eenvoudig Docker-toepassingen met meerdere containers kunnen definiëren en uitvoeren.
+Docker Compose is een hulpmiddel waarmee ontwikkelaars eenvoudig Docker-toepassingen met meerdere containers kunnen definiëren en uitvoeren.
+In plaats van alle containers één voor één met lange docker run-commando’s op te starten, kun je met Docker Compose alles regelen via één configuratiebestand: docker-compose.yml.
+Dit maakt het veel eenvoudiger om projecten te beheren die bijvoorbeeld bestaan uit een webserver, een database en andere diensten.
+
+het word vaak gebruikt met bijvoorbeeld:
+
+- Het hosten van een website via Nginx
+- Het draaien van een Python-project met afhankelijkheden
+- Het opzetten van een volledige webapplicatie met frontend, backend en database
+
+
 
 
 
