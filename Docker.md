@@ -110,6 +110,8 @@ Dit zorgt ervoor dat er een container wordt aangemaakt op port:8080 die verbonde
 
 # Wat is een Docker compose?
 
+Docker compose is een hulpmiddel waarmee ontwikkelaars eenvoudig Docker-toepassingen met meerdere containers kunnen definiëren en uitvoeren.
+
 
 
 
