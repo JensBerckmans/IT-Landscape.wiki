@@ -101,7 +101,7 @@ Als dit gedaan is moet je in je Dockerfile het volgende schrijven:
 
 - FROM nginx:alpine
 - RUN rm -rf /usr/share/nginx/html/
-- COPY . /index.html /usr/share/nginx/html
+- COPY . /index.html /usr/share/nginx/html/
 - EXPOSE 8080
 
 Dit zorgt ervoor dat er een container wordt aangemaakt op port:8080 die verbonden in met jouw index.html.
