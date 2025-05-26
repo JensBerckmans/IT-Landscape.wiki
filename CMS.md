@@ -14,3 +14,7 @@ Ik heb dit gekozen omdat dit de populairste is dat je vind op het internet en du
 
 Gutenberg Editor (Blok Editor): De [Block Editor](https://wordpress.org/gutenberg/) is een modern paradigma voor het bouwen en publiceren van WordPress-sites. Het maakt gebruik van een modulair systeem van blokken om content samen te stellen en op te maken en is ontworpen om rijke en flexibele lay-outs te creëren voor websites en digitale producten.
 
+### 2.2) Achterliggende programmeertalen.
+
+
+
