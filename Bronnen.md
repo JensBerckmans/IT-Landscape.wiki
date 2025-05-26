@@ -13,3 +13,7 @@ https://www.combell.com/nl/blog/wat-is-wordpress/ uitleg welke cms ik heb gebrui
 https://developer.wordpress.org/block-editor/ uitleg over een editor van mijn CMS
 
 https://teammade.be/wat-en-waarom-wordpress/  voor de achterliggende programmeertalen van mijn CMS (WordPress).
+
+https://wordpress.org/showcase/ bekende websites gemaakt met WordPress NASA
+
+https://wordpress.org/showcase/for-the-record-spotify/ bekende websites gemaakt met WordPress Spotify
