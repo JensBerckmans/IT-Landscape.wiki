@@ -17,3 +17,5 @@ https://teammade.be/wat-en-waarom-wordpress/  voor de achterliggende programmeer
 https://wordpress.org/showcase/nasa/ bekende websites gemaakt met WordPress NASA
 
 https://wordpress.org/showcase/for-the-record-spotify/ bekende websites gemaakt met WordPress Spotify
+
+https://wordpress.org/showcase/meta-newsroom/ bekende websites gemaakt met WordPress META Newsroom
