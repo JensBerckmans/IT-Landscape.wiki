@@ -128,12 +128,20 @@ eerst ga je terug je terminal openen en gebruik je terug 'CMD' als jouw terminal
 Vervolgens typ je dit in jouw lege docker-compose bestand:
 
 - version: "3"
-- nginx:
-  - image: nginx:alpine
-  - ports:
-    - - "8080:80"
-  - volumes:
-    - - ./index.html:/usr/share/nginx/html/index.html
+- services:
+  - nginx:
+    - image: nginx:alpine
+    - ports:
+      - "8080:80"
+    - volumes:
+      - ./index.html:/usr/share/nginx/html/index.html
+
+Dit zorgt ervoor dat er een Docker Compose wordt opgestart op basis van een nginx:alpine (webserver), de poort 8080 word aan je computer gekoppeld zodat als je volgende stap uitvoert dit kunt zien op je localhost, en de volumes zorgt ervoor wat er in je index.html getypt word dat dit gekoppeld word aan je container en je dit dus ook op je localhost pagina kunt zien.
+![image](https://github.com/user-attachments/assets/465f7e06-8e0b-4906-9fb1-392d27baf51d)
+
+
+en dan de laatste stap om te zien of je Docker Compose werkt doe je "docker-compose up".
+
 
 
 
