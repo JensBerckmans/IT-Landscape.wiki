@@ -24,6 +24,7 @@ Gutenberg Editor (Blok Editor): De [Block Editor](https://wordpress.org/gutenber
 
 - NASA
 - Spotify
+- META Newsroom
 
 
 
