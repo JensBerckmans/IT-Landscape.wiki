@@ -1,6 +1,6 @@
 # Wat is Docker?
 
-Met Docker kun je jouw app of project in een soort ‘doosje’ stoppen. Dat doosje bevat alles wat nodig is om het te laten werken: bestanden, instellingen, en afhankelijkheden. Het maakt niet uit of je het op je eigen laptop gebruikt of op een andere computer het werkt overal hetzelfde. Zo voorkom je het bekende probleem: "Maar bij mij werkt het wel."
+Met Docker kun je jouw app of project in een soort ‘doosje’ stoppen. Dat doosje bevat alles wat nodig is om het te laten werken: bestanden, instellingen, en afhankelijkheden. Het maakt niet uit of je het op je eigen laptop gebruikt of op een andere computer het werkt overal hetzelfde.
 
 
 # Voordelen van Docker:
@@ -78,6 +78,17 @@ Het laatste commando is: 'docker rm <container_id>'. En dit verwijdert een gesto
 
 
 # Wat is een Dockerfile?
+
+
+
+# Aanmaken van een Dockerfile.
+
+Eerst start je met een nieuw mapje aan te maken tussen je bestanden. En als volgt kun je altijd de naam veranderen naar keuze.
+![image](https://github.com/user-attachments/assets/acb4b164-b72b-4e62-aa0f-0149ddbfa961)
+![image](https://github.com/user-attachments/assets/556b7b86-ac2f-43ca-9cf7-59c126000549)
+
+Daarna open je, je Visual Studio Code en open je de folder die je zojuist hebt aangemaakt. Als je dit gedaan hebt maak je een 'index.html' file om te starten.
+![Schermafbeelding 2025-05-26 111847](https://github.com/user-attachments/assets/cdf49881-95dc-4d3e-aad2-6976771457c1)
 
 
 
