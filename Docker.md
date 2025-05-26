@@ -79,7 +79,7 @@ Het laatste commando is: 'docker rm <container_id>'. En dit verwijdert een gesto
 
 # Wat is een Dockerfile?
 
-Een Dockerfile is een tekstdocument met instructies voor het bouwen van een Docker image. Het beschrijft stap voor stap je nodig hebt om een "container" op te zetten. En zo kun je je project altijd op dezelfde manier op starten zonder dat er iets veranderd als je het op een andere computer zou opstarten.
+Een Dockerfile is een tekstdocument met instructies voor het bouwen van een Docker image. Het beschrijft stap voor stap wat je nodig hebt om een "container" op te zetten. Zo kun je je project altijd op dezelfde manier op starten zonder dat er iets veranderd als je het op een andere computer zou opstarten.
 
 
 # Aanmaken van een Dockerfile.
@@ -96,6 +96,19 @@ Als volgende open je een terminal in je 'VS code' als je dit gedaan hebt selecte
 
 Daarna typ je in de terminal "echo. > Dockerfile" dit zorgt ervoor dat er een lege 'Dockerfile' wordt aangemaakt.
 ![image](https://github.com/user-attachments/assets/6a5383e1-ae0e-42be-bf27-ebd0177b3ffb)
+
+Als dit gedaan is moet je in je Dockerfile het volgende schrijven:
+
+- FROM nginx:alpine
+- RUN rm -rf /usr/share/nginx/html/
+- COPY . /index.html /usr/share/nginx/html
+- EXPOSE 8080
+
+Dit zorgt ervoor dat er een container wordt aangemaakt op port:8080 die verbonden in met jouw index.html.
+![image](https://github.com/user-attachments/assets/e0af44b0-f55a-48ae-9578-1387d4c62594)
+
+
+
 
 
 
