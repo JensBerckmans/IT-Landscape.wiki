@@ -16,5 +16,7 @@ Gutenberg Editor (Blok Editor): De [Block Editor](https://wordpress.org/gutenber
 
 ### 2.2) Achterliggende programmeertalen.
 
+- PHP
+- My-SQL database
 
 
