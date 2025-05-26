@@ -2,6 +2,8 @@
 
 Met Docker kun je jouw app of project in een soort ‘doosje’ stoppen. Dat doosje bevat alles wat nodig is om het te laten werken: bestanden, instellingen, en afhankelijkheden. Het maakt niet uit of je het op je eigen laptop gebruikt of op een andere computer het werkt overal hetzelfde.
 
+Docker is in principe een softwareontwikkelingsplatform en een soort virtualisatietechnologie waarmee we eenvoudig apps kunnen ontwikkelen en implementeren in overzichtelijke, virtuele containers. Dit betekent dat apps op dezelfde manier werken, ongeacht waar ze zijn of op welke computer ze draaien. Docker containers kunnen op vrijwel elke machine worden geïmplementeerd zonder dat er sprake is van compatibiliteitsproblemen, hierdoor blijft uw systeemonafhankelijk. Hierdoor is de software eenvoudiger te gebruiken, is er minder werk nodig om te ontwikkelen en is deze eenvoudig te onderhouden en implementeren. Deze containers die op uw computer of server draaien, gedragen zich als kleine microcomputers met zeer specifieke taken, elk met hun eigen besturingssysteem en hun geïsoleerde CPU-processen, geheugen en netwerkbronnen. En daardoor kunnen ze eenvoudig worden toegevoegd, verwijderd, gestopt en opnieuw gestart, zonder dat dit invloed heeft op elkaar of op de hostmachine. Containers voeren doorgaans 1 specifieke taak uit, bijvoorbeeld een "MySQL-database of een NodeJS-applicatie Vervolgens worden ze met elkaar verbonden in een netwerk en mogelijk geschaald.
+
 
 # Voordelen van Docker:
 - Je project werkt bij iedereen hetzelfde, of je het nu op je eigen laptop of op een server draait of bij iemand anders.
