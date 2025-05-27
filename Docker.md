@@ -57,7 +57,7 @@ En dan om natuurlijk de versie te zien voor je deze command in: docker --version
 Dan heb ik nog enkele ander basiscommando's zoals: 'docker run hello-world'. Deze start een testcontainer om te checken of Docker goed werkt. Docker downloadt dan ook automatisch de 'hello-world image' als je deze nog niet had.
 ![image](https://github.com/user-attachments/assets/8254cbb7-443b-4983-abed-1b8a70d777f9)
 
-Het volgende commando is: 'docker pull ubuntu'. Deze downloadt de officiële "Ubuntu image" van Docker Hub naar je computer. Je kunt ook een specifieke versie downloaden met dit commando: 'docker pull ubuntu:20.04'.
+Het volgende commando is: "docker pull ubuntu". Deze downloadt de officiële "Ubuntu image" van Docker Hub naar je computer. Je kunt ook een specifieke versie downloaden met dit commando: 'docker pull ubuntu:20.04'.
 ![image](https://github.com/user-attachments/assets/68ca67a4-7a30-463b-847f-daa2b2b5c776)
 
 Het derde commando is: 'docker ps -a'. Dit toont alle containers op je systeem, dus ook de gestopte. en als je dit commando gebruikt: 'docker ps -aq' dan toont het commando prompt alleen de ID's van de containers.
