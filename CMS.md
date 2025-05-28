@@ -32,7 +32,7 @@ Gutenberg Editor (Blok Editor): De [Block Editor](https://wordpress.org/gutenber
 
 3.1.1) Als eerst moet je Docker Desktop hebben gedownload normaal is dit al gebeurd als je het hele stappenplan hebt gevolgd elders kun je dit makkelijk doen in het hoofdstuk: "Docker" daar word dit als eerste uitgelegd hoe dit moet. 
 
-Stel je hebt Docker Desktop toch nog niet gedownload je kunt het doen als je deze link verder volgt: https://www.docker.com/products/docker-desktop/
+Stel je hebt Docker Desktop toch nog niet gedownload je kunt dit doen als je deze link verder volgt: https://www.docker.com/products/docker-desktop/
 
 3.1.2) Als volgende gaan we een "docker-compose.yml" file aanmaken in 'VS code', het is belangrijk dat die ook exact zo noemt. We zullen daar gebruik maken van WordPress en een MySQL-database. Als de file is aangemaakt dan ga je volgende code erin zetten:
 
