@@ -102,3 +102,11 @@ volumes:
 
 ## 3.2) Verwijzing naar bronnen waar je hulp kan vinden als er problemen zijn bij het opstartproces.
 Je kunt altijd naar deze site: https://stackoverflow.com/questions/tagged/wordpress gaan, dit is een site voor developers als ze problemen hebben kunnen ze hier vragen stellen en kunnen er anderen op antwoorden misschien is hier wel iemand met het soortgelijk probleem als dat u ondervindt.
+
+# 4) Hoe werkt WordPress? Hoe maak je er een cv op?
+
+### 4.1) Je start een nieuwe pagina door links boven over het +'je te bewegen met je muis en dan in de dropdown op pagina drukken.
+![Schermafbeelding 2025-05-28 212138](https://github.com/user-attachments/assets/342de09d-2d17-4bf9-89bf-4e7a6c4940de)
+
+### 4.2) 
+
