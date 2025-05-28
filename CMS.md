@@ -75,8 +75,6 @@ volumes:
   wordpress_data:
   db_data:
 ```
-![image](https://github.com/user-attachments/assets/bc6d1c1c-3604-46fe-b92b-f31c6e07aaaf)
-
 3.1.3) Als de code in je "docker-compose.yml" file staat dan open je terug je 'CMD' terminal en typ je: docker-compose up -d, als het in je terminal eruit ziet als op de foto zou je WordPress moeten draaien. 
 ![image](https://github.com/user-attachments/assets/c72f1ad0-b453-462a-bfa9-90c3c9be7883)
 
