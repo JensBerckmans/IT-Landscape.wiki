@@ -99,3 +99,6 @@ volumes:
 
 3.1.10) En dan kom je op de front pagina van WordPress.
 ![image](https://github.com/user-attachments/assets/3c7d5e1d-5c62-475a-88af-58bf9ad79e5f)
+
+## 3.2) Verwijzing naar bronnen waar je hulp kan vinden als er problemen zijn bij het opstartproces.
+Je kunt altijd naar deze site: https://stackoverflow.com/questions/tagged/wordpress gaan, dit is een site voor developers als ze problemen hebben kunnen ze hier vragen stellen en kunnen er anderen op antwoorden misschien is hier wel iemand met het soortgelijk probleem als dat u ondervindt.
