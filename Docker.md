@@ -1,9 +1,9 @@
-# Wat is Docker?
+# 1) Wat is Docker?
 
 Docker is een platform waarmee je makkelijk apps kunt bouwen, draaien en verplaatsen in zogenaamde 'containers'. Deze containers zorgen ervoor dat een app altijd hetzelfde werkt, ongeacht op welke computer of server je hem gebruikt. Ze bevatten alles wat de app nodig heeft en draaien los van elkaar, alsof het kleine, zelfstandige mini-computers zijn. Daardoor zijn ze makkelijk te starten, stoppen of vervangen zonder dat andere onderdelen last hebben. Elke container doet meestal één taak, zoals een database draaien of een webapp hosten, en je kunt ze met elkaar verbinden en eenvoudig opschalen.
 
 
-# Voordelen van Docker:
+# 1.1) Voordelen van Docker:
 - Je project werkt bij iedereen hetzelfde, of je het nu op je eigen laptop of op een server draait of bij iemand anders.
 
 - Containers zijn licht en starten snel op veel minder problemen dan met zware programma’s of andere virtuele machines.
@@ -13,7 +13,7 @@ Docker is een platform waarmee je makkelijk apps kunt bouwen, draaien en verplaa
 - Handig als je in een groep/team werkt, want iedereen kan makkelijk met exact dezelfde setup werken.
 
 
-# Installatie-instructies:
+# 2) Installatie-instructies:
 
 Installeer Docker op je computer dit kun je doen bij het volgen van deze link: https://www.docker.com/products/docker-desktop/ en vervolgens druk je op de knop: "Download Docker Desktop".
 ![image](https://github.com/user-attachments/assets/b9538bff-d14b-4648-9f2f-94adca958790)
@@ -42,7 +42,7 @@ Als je bent ingelogd krijg je de 'homepagina' van Docker te zien.
 
 
 
-# Enkele basiscommando’s:
+# 3) Enkele basiscommando’s:
 
 Als volgende ga je kijken welke versie je hebt op je laptop, dit doe je door een commando in te geven in de command prompt. Die open je door op de Windows knop + R in te drukken, eerst krijg je nog een klein venstertje te zien daar typ je 'cmd' en vervolgens druk je op 'ok'.
 
@@ -77,12 +77,12 @@ Het laatste commando is: 'docker rm <container_id>'. En dit verwijdert een gesto
 ![image](https://github.com/user-attachments/assets/c0754c57-be06-44a8-b30d-a753857aa21f)
 
 
-# Wat is een Dockerfile?
+# 5) Wat is een Dockerfile?
 
 Een Dockerfile is een tekstdocument met instructies voor het bouwen van een Docker image. Het beschrijft stap voor stap wat je nodig hebt om een "container" op te zetten. Zo kun je je project altijd op dezelfde manier op starten zonder dat er iets veranderd als je het op een andere computer zou opstarten.
 
 
-# Aanmaken van een Dockerfile.
+# 5.1) Aanmaken van een Dockerfile.
 
 Eerst start je met een nieuw mapje aan te maken tussen je bestanden. En als volgt kun je altijd de naam veranderen naar keuze.
 ![image](https://github.com/user-attachments/assets/acb4b164-b72b-4e62-aa0f-0149ddbfa961)
@@ -108,7 +108,7 @@ Dit zorgt ervoor dat er een container wordt aangemaakt op port:8080 die verbonde
 ![image](https://github.com/user-attachments/assets/e0af44b0-f55a-48ae-9578-1387d4c62594)
 
 
-# Wat is een Docker Compose?
+# 6) Wat is een Docker Compose?
 
 Docker Compose is een hulpmiddel waarmee ontwikkelaars eenvoudig Docker-toepassingen met meerdere containers kunnen definiëren en uitvoeren.
 In plaats van alle containers één voor één met lange docker run-commando’s op te starten, kun je met Docker Compose alles regelen via één configuratiebestand: docker-compose.yml.
@@ -120,7 +120,7 @@ het word vaak gebruikt met bijvoorbeeld:
 - Een Python-script draaien samen met een database
 - Een klein project met een frontend en backend die samen moeten werken
 
-# Voorbeeld van een Docker Compose bestand, met uitleg wat er aangemaakt wordt.
+# 6.1) Voorbeeld van een Docker Compose bestand, met uitleg wat er aangemaakt wordt.
 
 eerst ga je terug je terminal openen en gebruik je terug 'CMD' als jouw terminal dan typ je hierin: "echo. > docker-compose.yml" om een docker-compose bestand aan te maken.
 ![image](https://github.com/user-attachments/assets/4398f3ef-5bb1-4c02-ab89-05dc18cf4692)
