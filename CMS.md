@@ -88,6 +88,13 @@ volumes:
 3.1.6) Als je je localhost op Google opzoekt dan krijg je dit scherm te zien zoals op de foto hieronder. Daar selecteer je de taal die wenst te gebruiken/zien in je interface en druk je daarna op doorgaan.
 ![image](https://github.com/user-attachments/assets/fe1fea03-65f0-4126-8c0d-f200beb98194)
 
+3.1.7) bij het volgende scherm moet je jouw gegevens invullen zoals: de titel van jouw WordPress, jouw gebruikersnaam, een wachtwoord, je e-mailadres en dan kun je ook nog het vakje aanvinken als je niet wilt dat de website jouw WordPress gaat indexeren, daarna kun je drukken op de knop WordPress installeren. Daarna krijg je een scherm te zien dat het is gelukt en kun je op aanmelden drukken.
+![image](https://github.com/user-attachments/assets/db8ec57f-9a71-41c2-9bb4-ff8619a601cf)
+![image](https://github.com/user-attachments/assets/3cc845a3-af48-4cc0-9127-4d7ec6cbefd9)
+
+
+
+
 
 
 
