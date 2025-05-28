@@ -85,8 +85,9 @@ volumes:
 ![image](https://github.com/user-attachments/assets/fc209f04-94a0-4262-ba5a-ef63a3870614)
 ![image](https://github.com/user-attachments/assets/78aefc42-a368-4bc8-83e4-7f17e9fe77fb)
 
-3.1.6) Als je je localhost op Google opzoekt dan krijg je dit scherm te zien zoals op de foto hieronder. Daar selecteer je de taal die wenst te gebruiken/zien in je interface.
-![image](https://github.com/user-attachments/assets/b4f90ffd-3373-4e06-99b9-bfd2238d09fa)
+3.1.6) Als je je localhost op Google opzoekt dan krijg je dit scherm te zien zoals op de foto hieronder. Daar selecteer je de taal die wenst te gebruiken/zien in je interface en druk je daarna op doorgaan.
+![image](https://github.com/user-attachments/assets/fe1fea03-65f0-4126-8c0d-f200beb98194)
+
 
 
 
