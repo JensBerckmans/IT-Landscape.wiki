@@ -77,6 +77,18 @@ volumes:
 ```
 ![image](https://github.com/user-attachments/assets/bc6d1c1c-3604-46fe-b92b-f31c6e07aaaf)
 
+3.1.3) Als de code in je "docker-compose.yml" file staat dan open je terug je 'CMD' terminal en typ je: docker-compose up -d, als het in je terminal eruit ziet als op de foto zou je WordPress moeten draaien. 
+![image](https://github.com/user-attachments/assets/c72f1ad0-b453-462a-bfa9-90c3c9be7883)
+
+3.1.5) Moest het zijn dat je een foutmelding krijgt in je terminal, dan kan dit liggen omdat je niet de juiste versie in je code hebt gebruikt van je docker-compse.yml file. Helemaal vanboven kun je die terugvinden. Om te zien welke versie van Docker Desktop je hebt open je terug een gewone 'CMD' terminal op je computer dit doe je door de Windows knop + r in te drukken en in het kleine venstertje 'CMD' te typen daarna druk je op enter en krijg je je terminal tevoorschijn en dan typ je daarin "docker-compose --version"
+![image](https://github.com/user-attachments/assets/fb67fb64-c9b8-4504-820f-09d1f9ce1c88)
+
+3.1.5) Om te controleren of hij echt draaiende is kun je in je Docker Desktop gaan kijken of er een container actief is. Je kunt ook kijken of hij actief is door gewoon op Google je localhost:8080 op te zoeken.
+![image](https://github.com/user-attachments/assets/fc209f04-94a0-4262-ba5a-ef63a3870614)
+![image](https://github.com/user-attachments/assets/78aefc42-a368-4bc8-83e4-7f17e9fe77fb)
+
+
+
 
 
 
