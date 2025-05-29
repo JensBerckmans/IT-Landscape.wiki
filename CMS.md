@@ -111,8 +111,15 @@ Je kunt altijd naar deze site: https://stackoverflow.com/questions/tagged/wordpr
 ### 4.2) Als je pagina hebt aangemaakt dan krijg je vanboven te zien: "voeg titel toe" en daar zet je dan de titel van jouw pagina.
 ![image](https://github.com/user-attachments/assets/297ec90f-8614-4bac-9b2a-22f5824db56b)
 
-### 4.3) om een stukje tekst toe te voegen wil je natuurlijk eerst een soort tussentitel hebben daarvoor selecteer je links in je scherm "koptekst" en dan typ je de naam van je tussentitel. Moest je zoals bij mij soorten "blokken" niet ziet staan dan moet je links boven eerst op het +'je duwen.
+### 4.3) Om een stukje tekst toe te voegen wil je natuurlijk eerst een soort tussentitel hebben daarvoor selecteer je links in je scherm "koptekst" en dan typ je de naam van je tussentitel. Moest je zoals bij mij soorten "blokken" niet ziet staan dan moet je links boven eerst op het +'je duwen.
 ![image](https://github.com/user-attachments/assets/cc41e470-8416-4a92-9e93-4d8bde528136)
+
+### 4.4) De soort koptekst dus de grootte van je tussentitel druk je op je geschreven tussentitel druk je zoals bij mij op de moment op "H2" en in de dropdown kun je kiezen welke soort je wilt hebben.
+![image](https://github.com/user-attachments/assets/b9555c5b-a9b7-4bf8-bc0a-ada54c139d45)
+
+### 4.5) en dan om je tekst of info toe te voegen druk je link op "Paragraaf" en dan kun je je tekst typen.
+![image](https://github.com/user-attachments/assets/218cc398-affe-4ac0-abaf-09ee1f06f87d)
+
 
 
 
