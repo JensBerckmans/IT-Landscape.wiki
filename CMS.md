@@ -108,8 +108,11 @@ Je kunt altijd naar deze site: https://stackoverflow.com/questions/tagged/wordpr
 ### 4.1) Je start een nieuwe pagina door links boven over het +'je te bewegen met je muis en dan in de dropdown op pagina drukken.
 ![Schermafbeelding 2025-05-28 212138](https://github.com/user-attachments/assets/342de09d-2d17-4bf9-89bf-4e7a6c4940de)
 
-### 4.2) Als je pagina hebt aangemaakt dan krijg je vanboven te zien: "voeg titel toe" en daar zet je dan de titel van jouw pagina
+### 4.2) Als je pagina hebt aangemaakt dan krijg je vanboven te zien: "voeg titel toe" en daar zet je dan de titel van jouw pagina.
 ![image](https://github.com/user-attachments/assets/297ec90f-8614-4bac-9b2a-22f5824db56b)
+
+### 4.3) om een stukje tekst toe te voegen wil je natuurlijk eerst een soort tussentitel hebben daarvoor selecteer je links in je scherm "koptekst" en dan typ je de naam van je tussentitel. Moest je zoals bij mij soorten "blokken" niet ziet staan dan moet je links boven eerst op het +'je duwen.
+![image](https://github.com/user-attachments/assets/cc41e470-8416-4a92-9e93-4d8bde528136)
 
 
 
