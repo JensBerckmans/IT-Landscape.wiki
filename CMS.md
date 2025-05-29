@@ -108,17 +108,49 @@ Je kunt altijd naar deze site: https://stackoverflow.com/questions/tagged/wordpr
 ### 4.1) Je start een nieuwe pagina door links boven over het +'je te bewegen met je muis en dan in de dropdown op pagina drukken.
 ![Schermafbeelding 2025-05-28 212138](https://github.com/user-attachments/assets/342de09d-2d17-4bf9-89bf-4e7a6c4940de)
 
-### 4.2) Als je pagina hebt aangemaakt dan krijg je vanboven te zien: "voeg titel toe" en daar zet je dan de titel van jouw pagina.
+### 4.2) Om een thema te kiezen op jouw WordPress pagina kun je dit doen door links in het menu op "Weergave" te drukken en dan thema's.
+![image](https://github.com/user-attachments/assets/17559e6b-c3a1-4261-8432-ef8c2db6ffb8)
+
+### 4.3) Als je pagina hebt aangemaakt dan krijg je vanboven te zien: "voeg titel toe" en daar zet je dan de titel van jouw pagina.
 ![image](https://github.com/user-attachments/assets/297ec90f-8614-4bac-9b2a-22f5824db56b)
 
-### 4.3) Om een stukje tekst toe te voegen wil je natuurlijk eerst een soort tussentitel hebben daarvoor selecteer je links in je scherm "koptekst" en dan typ je de naam van je tussentitel. Moest je zoals bij mij soorten "blokken" niet ziet staan dan moet je links boven eerst op het +'je duwen.
+### 4.4) Om een stukje tekst toe te voegen wil je natuurlijk eerst een soort tussentitel hebben daarvoor selecteer je links in je scherm "koptekst" en dan typ je de naam van je tussentitel. Moest je zoals bij mij soorten "blokken" niet ziet staan dan moet je links boven eerst op het +'je duwen.
 ![image](https://github.com/user-attachments/assets/cc41e470-8416-4a92-9e93-4d8bde528136)
 
-### 4.4) De soort koptekst dus de grootte van je tussentitel druk je op je geschreven tussentitel druk je zoals bij mij op de moment op "H2" en in de dropdown kun je kiezen welke soort je wilt hebben.
+### 4.5) De soort koptekst dus de grootte van je tussentitel druk je op je geschreven tussentitel druk je zoals bij mij op de moment op "H2" en in de dropdown kun je kiezen welke soort je wilt hebben.
 ![image](https://github.com/user-attachments/assets/b9555c5b-a9b7-4bf8-bc0a-ada54c139d45)
 
-### 4.5) en dan om je tekst of info toe te voegen druk je link op "Paragraaf" en dan kun je je tekst typen.
+### 4.6) Om een lijstje toe te voegen druk je zoals verwacht op de knop "Lijst" deze staat ook links in het scherm. Als je een volgend puntje wilt creëren druk je gewoon op 'enter'. wil je een lijstje maken onder een bestaand lijstpuntje druk je gewoon op 'spatie' en dan word er een nieuw puntje als lijstje aangemaakt.
+![image](https://github.com/user-attachments/assets/da2521dd-a3d1-489f-b46e-1107bf9fa656)
+![image](https://github.com/user-attachments/assets/eb15054d-32dc-4a11-a378-8b609fdd779f)
+
+### 4.7) Wil je nu iets vet -of cursiefgedrukt hebben staan druk je op de paragraaf waar je je woord of zin vet of cursief wilt hebben staan dan selcteer je wat er aangepast moet worden en druk je op de dikke 'B' of op het 'schuine lijntje'.
+![image](https://github.com/user-attachments/assets/4d14e3dc-daff-413c-9976-0f050bf7b429)
+
+### 4.8) Wil je nu een foto toevoegen scrol je links bij de "blokken" naar beneden tot dat je afbeelding ziet staan, vervolgens zoek je in je bestanden van je computer naar de foto die je wilt plaatsen.
+![image](https://github.com/user-attachments/assets/73101537-856a-4dbc-b5d8-e5f728680ecd)
+
+### 4.9) Om de foto uit te lijnen naar waar je wilt zoals dat die bij mij links staat druk je op de foto en dan op het icoontje met 2 dunne lijntjes en 1 dikke. Als de dropdown naar beneden gaat kun je kiezen waar je je foto uitgelijnd wilt hebben.
+![image](https://github.com/user-attachments/assets/ca88c80e-d885-424d-9b3f-ab78ed8a93f5)
+
+### 4.10) Voor de onderscheiding lijn toe te voegen ga terug links op zoek naar het juiste icoontje en dat is "scheidingsteken". dan druk je daarop, maar dan heb je nog altijd maar een klein lijntje staan deze kun je nog veranderen zoals bij mij naar een 'brede lijn' of een 'stippellijn'.
+![image](https://github.com/user-attachments/assets/00f98cb9-f0b2-4884-bde0-c010ddf21825)
+
+### 4.11) En dan om je tekst of info toe te voegen druk je links op "Paragraaf" en dan kun je je tekst typen.
 ![image](https://github.com/user-attachments/assets/218cc398-affe-4ac0-abaf-09ee1f06f87d)
+
+### 4.12) Als je pagina dan af is druk je op "opslaan" rechts boven.
+![image](https://github.com/user-attachments/assets/24c023f3-2f96-427d-8647-4cb9b2ed6fc7)
+
+### 4.13) Om je resultaat eens te bekijken druk je rechts boven op het vierkantje met de pijl in.
+![image](https://github.com/user-attachments/assets/af0841fb-f23c-476c-910d-f1d7f22dbe36)
+
+### 4.14) Om terug te gaan naar het algemene scherm van WordPress druk je linksboven in de hoek op het "WordPress" logo.
+![image](https://github.com/user-attachments/assets/c79bbad4-0ffc-4538-a39c-b16ccc4453d2)
+
+### 4.15) Ten slotte als je op de algemene home pagina van WordPress bent en je wilt naar je pagina's gaan druk je links in het menu op "pagina's" en daarna op "alle pagina's". Om je pagina terug te openen druk je op de titel van jouw pagina die je wil openen.
+![image](https://github.com/user-attachments/assets/e3a4acee-ce61-439a-92af-292bb001a490)
+
 
 
 
