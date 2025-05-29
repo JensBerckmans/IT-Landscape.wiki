@@ -154,7 +154,7 @@ Je kunt altijd naar deze site: https://stackoverflow.com/questions/tagged/wordpr
 # 5) Eindresultaat
 ![image](https://github.com/user-attachments/assets/6a7ecc0a-feba-49b1-bb5f-453eec22cc08)
 ![image](https://github.com/user-attachments/assets/541a1082-5590-4dd7-8cc7-2a1df29301df)
-![image](https://github.com/user-attachments/assets/f2746fe5-e298-43e2-aa79-f7321760c124) width: 10px height: 10px
+![image](https://github.com/user-attachments/assets/f2746fe5-e298-43e2-aa79-f7321760c124)
 
 
 
