@@ -75,29 +75,29 @@ volumes:
   wordpress_data:
   db_data:
 ```
-3.1.3) Als de code in je "docker-compose.yml" file staat dan open je terug je 'CMD' terminal en typ je: "docker-compose up -d", als het in je terminal eruit ziet als op de foto zou je WordPress moeten draaien. 
+### 3.1.3) Als de code in je "docker-compose.yml" file staat dan open je terug je 'CMD' terminal en typ je: "docker-compose up -d", als het in je terminal eruit ziet als op de foto zou je WordPress moeten draaien. 
 ![image](https://github.com/user-attachments/assets/c72f1ad0-b453-462a-bfa9-90c3c9be7883)
 
-3.1.5) Moest het zijn dat je een foutmelding krijgt in je terminal, dan kan dit liggen omdat je niet de juiste versie in je code hebt gebruikt van je docker-compse.yml file, Helemaal vanboven kun je die terugvinden. Om te zien welke versie van Docker Desktop je hebt open je terug een gewone 'CMD' terminal op je computer. Dit doe je door: "Windows knop + r" in te drukken en in het kleine venstertje 'CMD' te typen daarna druk je op enter en krijg je je terminal te zien als volgt typ je daarin "docker-compose --version"
+### 3.1.4) Moest het zijn dat je een foutmelding krijgt in je terminal, dan kan dit liggen omdat je niet de juiste versie in je code hebt gebruikt van je docker-compse.yml file, Helemaal vanboven kun je die terugvinden. Om te zien welke versie van Docker Desktop je hebt open je terug een gewone 'CMD' terminal op je computer. Dit doe je door: "Windows knop + r" in te drukken en in het kleine venstertje 'CMD' te typen daarna druk je op enter en krijg je je terminal te zien als volgt typ je daarin "docker-compose --version"
 ![image](https://github.com/user-attachments/assets/fb67fb64-c9b8-4504-820f-09d1f9ce1c88)
 
-3.1.5) Om te controleren of hij echt draaiende is kun je in je Docker Desktop gaan kijken of er een container actief is. Je kunt ook kijken of hij actief is door gewoon op Google je localhost:8080 op te zoeken.
+### 3.1.5) Om te controleren of hij echt draaiende is kun je in je Docker Desktop gaan kijken of er een container actief is. Je kunt ook kijken of hij actief is door gewoon op Google je localhost:8080 op te zoeken.
 ![image](https://github.com/user-attachments/assets/fc209f04-94a0-4262-ba5a-ef63a3870614)
 ![image](https://github.com/user-attachments/assets/78aefc42-a368-4bc8-83e4-7f17e9fe77fb)
 
-3.1.6) Als je je localhost op Google opzoekt dan krijg je dit scherm te zien zoals op de foto hieronder. Daar selecteer je de taal die wenst te gebruiken/zien in je interface en druk je daarna op doorgaan.
+### 3.1.6) Als je je localhost op Google opzoekt dan krijg je dit scherm te zien zoals op de foto hieronder. Daar selecteer je de taal die wenst te gebruiken/zien in je interface en druk je daarna op doorgaan.
 ![image](https://github.com/user-attachments/assets/fe1fea03-65f0-4126-8c0d-f200beb98194)
 
-3.1.7) Bij het volgende scherm moet je jouw gegevens invullen zoals: de titel van jouw WordPress, jouw gebruikersnaam, een wachtwoord, je e-mailadres en dan kun je ook nog het vakje aanvinken als je niet wilt dat de website jouw WordPress gaat indexeren, daarna kun je drukken op de knop WordPress installeren.  
+### 3.1.7) Bij het volgende scherm moet je jouw gegevens invullen zoals: de titel van jouw WordPress, jouw gebruikersnaam, een wachtwoord, je e-mailadres en dan kun je ook nog het vakje aanvinken als je niet wilt dat de website jouw WordPress gaat indexeren, daarna kun je drukken op de knop WordPress installeren.  
 ![image](https://github.com/user-attachments/assets/db8ec57f-9a71-41c2-9bb4-ff8619a601cf)
 
-3.1.8)Daarna krijg je een scherm te zien dat het is gelukt en kun je op aanmelden drukken.
+### 3.1.8)Daarna krijg je een scherm te zien dat het is gelukt en kun je op aanmelden drukken.
 ![image](https://github.com/user-attachments/assets/3cc845a3-af48-4cc0-9127-4d7ec6cbefd9)
 
-3.1.9) Dan meldt je jezelf aan met de inloggegevens van daarjuist en druk je op aanmelden.
+### 3.1.9) Dan meldt je jezelf aan met de inloggegevens van daarjuist en druk je op aanmelden.
 ![image](https://github.com/user-attachments/assets/c5e15bbc-8b4a-4f3e-88f8-50b0d20e9e1d)
 
-3.1.10) En dan kom je op de front pagina van WordPress.
+### 3.1.10) En dan kom je op de front pagina van WordPress.
 ![image](https://github.com/user-attachments/assets/3c7d5e1d-5c62-475a-88af-58bf9ad79e5f)
 
 ## 3.2) Verwijzing naar bronnen waar je hulp kan vinden als er problemen zijn bij het opstartproces.
