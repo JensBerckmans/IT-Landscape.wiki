@@ -151,6 +151,12 @@ Je kunt altijd naar deze site: https://stackoverflow.com/questions/tagged/wordpr
 ### 4.15) Ten slotte als je op de algemene home pagina van WordPress bent en je wilt naar je pagina's gaan druk je links in het menu op "pagina's" en daarna op "alle pagina's". Om je pagina terug te openen druk je op de titel van jouw pagina die je wil openen.
 ![image](https://github.com/user-attachments/assets/e3a4acee-ce61-439a-92af-292bb001a490)
 
+# 5) Eindresultaat
+![image](https://github.com/user-attachments/assets/6a7ecc0a-feba-49b1-bb5f-453eec22cc08)
+![image](https://github.com/user-attachments/assets/541a1082-5590-4dd7-8cc7-2a1df29301df)
+![image](https://github.com/user-attachments/assets/f2746fe5-e298-43e2-aa79-f7321760c124) width: 10px height: 10px
+
+
 
 
 
