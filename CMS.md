@@ -108,5 +108,9 @@ Je kunt altijd naar deze site: https://stackoverflow.com/questions/tagged/wordpr
 ### 4.1) Je start een nieuwe pagina door links boven over het +'je te bewegen met je muis en dan in de dropdown op pagina drukken.
 ![Schermafbeelding 2025-05-28 212138](https://github.com/user-attachments/assets/342de09d-2d17-4bf9-89bf-4e7a6c4940de)
 
-### 4.2) 
+### 4.2) Als je pagina hebt aangemaakt dan krijg je vanboven te zien: "voeg titel toe" en daar zet je dan de titel van jouw pagina
+![image](https://github.com/user-attachments/assets/297ec90f-8614-4bac-9b2a-22f5824db56b)
+
+
+
 
