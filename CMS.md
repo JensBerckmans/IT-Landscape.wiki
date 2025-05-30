@@ -20,7 +20,7 @@ Gutenberg Editor (Blok Editor): De [Block Editor](https://wordpress.org/gutenber
 - My-SQL database: Alle content wordt opgeslagen in deze programmeertaal als database.
 - HTML, CSS, JS: Voor de structuur van de frontend wordt HTML gebruikt, CSS voor de stijl en JavaScript voor de interactieve functies.
 
-### 2.3) populaire websites die gebruik maken van WordPress
+### 2.3) Populaire websites die gebruik maken van WordPress.
 
 - NASA
 - Spotify
