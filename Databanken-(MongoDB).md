@@ -18,4 +18,8 @@ In plaats van tabellen en rijen te gebruiken zoals traditionele relationele data
 
 ## 1.3) Praktische toepassingen van MongoDB
 
-
+- **Moderne webapplicaties**: MongoDB is ideaal voor het bouwen van schaalbare, datagedreven webapplicaties.
+- **Big data-applicaties:** Door de ondersteuning van veel verschillende gegevenstypen, realtime analyse en horizontale schaalbaarheid, is MongoDB zeer geschikt voor big data-oplossingen
+- **Realtime data-analyse:** Bedrijven gebruiken MongoDB om gegevens in realtime te analyseren, trends op te sporen en snellere beslissingen te nemen.
+-** AI, edge computing & IoT:** Het flexibele datamodel en de schaalbaarheid maken MongoDB ideaal voor AI-, edge- en IoT-toepassingen, waarbij grote volumes uiteenlopende data snel verwerkt moeten worden.
+- **Single view-applicaties:** Met MongoDB kun je eenvoudig gegevens uit meerdere bronnen combineren in één overzicht.
