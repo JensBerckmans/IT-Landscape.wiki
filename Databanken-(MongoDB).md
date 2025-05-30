@@ -8,10 +8,10 @@ In plaats van tabellen en rijen te gebruiken zoals traditionele relationele data
 
 ## 1.2) Voordelen van MongoDB
 
-- Schaalbaarheid: MongoDB is vanaf de basis ontworpen als gedistribueerde database. Het kan binnen en tussen meerdere gedistribueerde datacenters worden opgeschaald. Dit biedt nieuwe niveaus van beschikbaarheid en schaalbaarheid, die voorheen onbereikbaar waren met relationele databases zoals MySQL.
+- **Schaalbaarheid:** MongoDB is vanaf de basis ontworpen als gedistribueerde database. Het kan binnen en tussen meerdere gedistribueerde datacenters worden opgeschaald. Dit biedt nieuwe niveaus van beschikbaarheid en schaalbaarheid, die voorheen onbereikbaar waren met relationele databases zoals MySQL.
 
-- Prestaties: Als database leunt MongoDB voor opslag zwaar op RAM. Dit maakt snellere prestaties mogelijk tijdens het uitvoeren van query's. Waar mogelijk haalt MongoDB de gegevens direct uit het RAM-geheugen in plaats vanaf de harde schijf. Databaseverzoeken produceren hierdoor sneller een antwoord.
+- **Prestaties:** Als database leunt MongoDB voor opslag zwaar op RAM. Dit maakt snellere prestaties mogelijk tijdens het uitvoeren van query's. Waar mogelijk haalt MongoDB de gegevens direct uit het RAM-geheugen in plaats vanaf de harde schijf. Databaseverzoeken produceren hierdoor sneller een antwoord.
 
-- Ontwikkelaarsvriendelijk: MongoDB-documenten zijn van nature geschikt voor moderne, objectgeoriënteerde programmeertalen. Het gebruik van MongoDB elimineert de complexe ORM-laag (object-relational mapping) waarmee objecten tot code voor relationele tabellen worden omgezet.
+- **Ontwikkelaarsvriendelijk:** MongoDB-documenten zijn van nature geschikt voor moderne, objectgeoriënteerde programmeertalen. Het gebruik van MongoDB elimineert de complexe ORM-laag (object-relational mapping) waarmee objecten tot code voor relationele tabellen worden omgezet.
 
-- Hoge beschikbaarheid: Kenmerken zoals replicatie en gridFS verhogen de beschikbaarheid van gegevens. Door middel van indexering is het opvragen van documenten ook gemakkelijk.
+- **Hoge beschikbaarheid:** Kenmerken zoals replicatie en gridFS verhogen de beschikbaarheid van gegevens. Door middel van indexering is het opvragen van documenten ook gemakkelijk.
