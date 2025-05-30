@@ -1,6 +1,8 @@
+https://docs.docker.com/reference/cli/docker/       De basiscommando's die ik heb kun je op deze site vinden
+
 https://dev.to/dera2024/deploying-a-static-website-with-docker-and-nginx-518g?               voor de inhoud van de dockerfile
 
-foto op de homepagina met ai gegenereerd
+https://chatgpt.com         foto op de homepagina met ai gegenereerd
 
 wat is docker: https://www.youtube.com/watch?v=_dfLOzuIg2o&t=70s
 
