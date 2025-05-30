@@ -26,7 +26,7 @@ In plaats van tabellen en rijen te gebruiken zoals traditionele relationele data
 
 # 2) Installatie van MongoDB
 
-## 2.1) Gedetailleerde instructies voor het starten van een MongoDB container met docker
+## 2.1) Gedetailleerde instructies voor het starten van een MongoDB container met docker + Bijkomendse installatie van een beheerssoftware met behulp van docker
 
 ### 2.1.1) Als eerst zorg je ervoor dat "Docker Desktop" is geïnstalleerd op je computer, normaal zou dit al gebeurd moeten zijn als je de vorige stappen ook hebt ondergaan.
 
