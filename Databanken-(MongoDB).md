@@ -80,6 +80,8 @@ services:
 
 # 3) Beheer van een MongoDB
 
+## 3.1) Uitleg van basisbeheersacties zoals het maken van back-ups en schaalbaarheid.
 
+### 3.1.1) 
 
 
