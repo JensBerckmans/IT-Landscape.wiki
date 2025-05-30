@@ -15,3 +15,7 @@ In plaats van tabellen en rijen te gebruiken zoals traditionele relationele data
 - **Ontwikkelaarsvriendelijk:** MongoDB-documenten zijn van nature geschikt voor moderne, objectgeoriënteerde programmeertalen. Het gebruik van MongoDB elimineert de complexe ORM-laag (object-relational mapping) waarmee objecten tot code voor relationele tabellen worden omgezet.
 
 - **Hoge beschikbaarheid:** Kenmerken zoals replicatie en gridFS verhogen de beschikbaarheid van gegevens. Door middel van indexering is het opvragen van documenten ook gemakkelijk.
+
+## 1.3) Praktische toepassingen van MongoDB
+
+
