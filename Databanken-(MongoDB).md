@@ -61,5 +61,10 @@ services:
     depends_on:
       - mongo
 ```
-### 2.1.4) Vervolgens als de 2 file's aangemaakt zijn en de code hierboven in de 'docker-compose.yml' staat open je terug je terminal in "VS code" en typ je "docker-compose up -d" dan word er een 'Mongo image' 
-![image](https://github.com/user-attachments/assets/301a162d-3e1d-4b5e-8731-5c06514b89df)
+### 2.1.4) Vervolgens als de 2 file's aangemaakt zijn en de code hierboven in de 'docker-compose.yml' staat, open je terug je terminal in "VS code" en typ je "docker-compose up -d" dan word er een 'Mongo' container aangemaakt en met "docker ps" kun je in je terminal ook zien of deze actief is.
+![image](https://github.com/user-attachments/assets/36367d9a-ce36-454a-9598-38039924e5d9)
+![image](https://github.com/user-attachments/assets/2a4ef212-c80e-4288-9bde-7a289213af9f)
+
+## 2.2) Voorbeelden van Docker commando's voor het beheren van een "MongoDB" container.
+
+### 2.2.1) 
