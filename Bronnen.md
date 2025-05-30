@@ -26,4 +26,4 @@ https://hub.docker.com/_/wordpress voor de code die in de docker-compose.yml moe
 
 https://www.ovhcloud.com/nl/learn/what-is-mongodb/  uitleg van wat is MongoDB, de voordelen van MongoDB en praktische toepassingen van MongoDB.
 
-https://github.com/mongo-express/mongo-express-docker/blob/master/docker-compose.yml   de code voor mijn "docker-compose.yml" voor MongoDB.
+https://www.tutorials24x7.com/devops/containerize-mongodb-and-mongo-express-using-docker-containers?   de code voor mijn "docker-compose.yml" voor MongoDB.
