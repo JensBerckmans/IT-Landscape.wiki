@@ -60,6 +60,6 @@ services:
       ME_CONFIG_MONGODB_SERVER: mongo
     depends_on:
       - mongo
-´´´
+```
 ### 2.1.4) Vervolgens als de 2 file's aangemaakt zijn en de code hierboven in de 'docker-compose.yml' staat open je terug je terminal in "VS code" en typ je ```docker-compose up -d´´´ dan word er een 'Mongo image' 
 ![image](https://github.com/user-attachments/assets/301a162d-3e1d-4b5e-8731-5c06514b89df)
