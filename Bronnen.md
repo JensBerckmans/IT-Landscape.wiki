@@ -23,3 +23,5 @@ https://wordpress.org/showcase/for-the-record-spotify/ bekende websites gemaakt 
 https://wordpress.org/showcase/meta-newsroom/ bekende websites gemaakt met WordPress META Newsroom
 
 https://hub.docker.com/_/wordpress voor de code die in de docker-compose.yml moet staan
+
+https://www.ovhcloud.com/nl/learn/what-is-mongodb/  uitleg van wat is MongoDB
