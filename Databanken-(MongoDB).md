@@ -6,3 +6,6 @@ MongoDB is een documentgeoriënteerd databaseprogramma dat op meerdere platforms
 
 In plaats van tabellen en rijen te gebruiken zoals traditionele relationele databases, maakt MongoDB gebruik van verzamelingen en documenten. Documenten bestaan uit zogeheten sleutel-waardeparen (“key-value pairs”), de basiseenheden voor gegevens in MongoDB, en verzamelingen bevatten sets documenten.
 
+## 1.2) Voordelen van MongoDB
+
+
