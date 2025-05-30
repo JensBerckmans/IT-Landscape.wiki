@@ -57,23 +57,27 @@ Docker is een platform waarmee je makkelijk apps kunt bouwen, draaien en verplaa
 ### 3.4) Dan heb ik nog enkele ander basiscommando's zoals: 'docker run hello-world'. Deze start een testcontainer om te checken of Docker goed werkt. Docker downloadt dan ook automatisch de 'hello-world image' als je deze nog niet had.
 ![image](https://github.com/user-attachments/assets/8254cbb7-443b-4983-abed-1b8a70d777f9)
 
-### 3.5) Het volgende commando is: 'docker pull ubuntu'. Deze downloadt de officiële "Ubuntu image" van Docker Hub naar je computer. Je kunt ook een specifieke versie downloaden met dit commando: 'docker pull ubuntu:20.04'.
+### 3.5) Ook heb je nog dit commando: "docker run -dp 80:80 docker/getting-started" als je deze in je terminal van je computer zet dan word er op je 'localhost:80' de "Docker getting started" tutorial opgezet.
+![image](https://github.com/user-attachments/assets/b2ef9bdf-ca4d-452d-b23b-d5f79fa31974)
+![image](https://github.com/user-attachments/assets/3c55e7b7-b6b7-49b5-bd23-7ea7d723f024)
+
+### 3.6) Het volgende commando is: 'docker pull ubuntu'. Deze downloadt de officiële "Ubuntu image" van Docker Hub naar je computer. Je kunt ook een specifieke versie downloaden met dit commando: 'docker pull ubuntu:20.04'.
 ![image](https://github.com/user-attachments/assets/68ca67a4-7a30-463b-847f-daa2b2b5c776)
 
-### 3.6) Het derde commando is: 'docker ps -a'. Dit toont alle containers op je systeem, dus ook de gestopte. en als je dit commando gebruikt:     'docker ps -aq' dan toont het commando prompt alleen de ID's van de containers.
+### 3.7) Het derde commando is: 'docker ps -a'. Dit toont alle containers op je systeem, dus ook de gestopte. en als je dit commando gebruikt:     'docker ps -aq' dan toont het commando prompt alleen de ID's van de containers.
 ![image](https://github.com/user-attachments/assets/fd878fd8-6578-4ad2-9ba4-2784f5cc7ea8)
 
-### 3.7) Het vierde commando is: 'docker images'. Dit toont een lijst van alle images die je lokaal hebt opgeslagen.
+### 3.8) Het vierde commando is: 'docker images'. Dit toont een lijst van alle images die je lokaal hebt opgeslagen.
 ![image](https://github.com/user-attachments/assets/8db55eaf-dd77-49cb-bfd6-03873139da5f)
 
-### 3.8) Het vijfde commando is: 'docker run -it ubuntu bash'. Dit commando start een Ubuntu-container interactief met een Bash-terminal, dit zie je in het home menu van je Docker desktop. Je kunt ook zien of de container actief is door het groene bolletje links van de naam van de container (de 'I' houdt de standaardinvoer open, de 'T' maakt een terminal aan en de 'bash' opent de bash-shell binnenin de container).
+### 3.9) Het vijfde commando is: 'docker run -it ubuntu bash'. Dit commando start een Ubuntu-container interactief met een Bash-terminal, dit zie je in het home menu van je Docker desktop. Je kunt ook zien of de container actief is door het groene bolletje links van de naam van de container (de 'I' houdt de standaardinvoer open, de 'T' maakt een terminal aan en de 'bash' opent de bash-shell binnenin de container).
 ![image](https://github.com/user-attachments/assets/4611f994-5949-49d0-b186-ee17cf98d223)
 
-### 3.9) En het zesde commando is: 'docker stop <container_id>'. Dit stopt een draaiende container dan gaat het groene bolletje uit. En als je niet weet wat je container_id is dan voor je dit commando uit: 'docker ps -a'.
+### 3.10) En het zesde commando is: 'docker stop <container_id>'. Dit stopt een draaiende container dan gaat het groene bolletje uit. En als je niet weet wat je container_id is dan voor je dit commando uit: 'docker ps -a'.
 ![image](https://github.com/user-attachments/assets/07e09aa2-8783-4d87-a2a8-6c62b2729211)
 ![image](https://github.com/user-attachments/assets/54c0717b-bbaf-4c76-917f-4ad151b63a0b)
 
-### 3.10) Het laatste commando is: 'docker rm <container_id>'. En dit verwijdert een gestopte container van je systeem.
+### 3.11) Het laatste commando is: 'docker rm <container_id>'. En dit verwijdert een gestopte container van je systeem.
 ![image](https://github.com/user-attachments/assets/c0754c57-be06-44a8-b30d-a753857aa21f)
 
 
