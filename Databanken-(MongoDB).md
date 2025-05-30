@@ -78,3 +78,7 @@ services:
 
 ### 2.2.4) Het vierde commando is "docker start <NAME_Container>. Dit commando start een eerder gestopte container, en een variant hiervan is      "docker stop <NAME_Container>".
 
+# 3) Beheer van een MongoDB
+
+
+
