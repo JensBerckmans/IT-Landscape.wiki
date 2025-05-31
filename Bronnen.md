@@ -1,33 +1,50 @@
-https://docs.docker.com/reference/cli/docker/       De basiscommando's die ik heb kun je op deze site vinden
+# De basiscommando's die ik heb kun je op deze site vinden
+https://docs.docker.com/reference/cli/docker/       
 
-https://dev.to/dera2024/deploying-a-static-website-with-docker-and-nginx-518g               voor de inhoud van de dockerfile.
+# voor de inhoud van de dockerfile.
+https://dev.to/dera2024/deploying-a-static-website-with-docker-and-nginx-518g               
 
-https://chatgpt.com         foto op de homepagina met ai gegenereerd.
+# foto op de homepagina met ai gegenereerd.
+https://chatgpt.com         
 
-wat is docker: https://www.youtube.com/watch?v=_dfLOzuIg2o&t=70s
+# wat is docker: 
+https://www.youtube.com/watch?v=_dfLOzuIg2o&t=70s
 
-wat is dockercompose? https://www.youtube.com/watch?v=f3xb7kt_dH4
+# wat is dockercompose? 
+https://www.youtube.com/watch?v=f3xb7kt_dH4
 
-https://www.youtube.com/watch?v=0tnBU4Ywqmg voor de inhoud van de docker compose.
+# voor de inhoud van de docker compose.
+https://www.youtube.com/watch?v=0tnBU4Ywqmg 
 
-https://www.combell.com/nl/blog/wat-is-wordpress/ uitleg welke cms ik heb gebruikt wat dat die inhoud.
+# uitleg welke cms ik heb gebruikt wat dat die inhoud.
+https://www.combell.com/nl/blog/wat-is-wordpress/ 
 
-https://developer.wordpress.org/block-editor/ uitleg over een editor van mijn CMS.
+# uitleg over een editor van mijn CMS.
+https://developer.wordpress.org/block-editor/ 
 
-https://teammade.be/wat-en-waarom-wordpress/  voor de achterliggende programmeertalen van mijn CMS (WordPress).
+# voor de achterliggende programmeertalen van mijn CMS (WordPress).
+https://teammade.be/wat-en-waarom-wordpress/ 
 
-https://wordpress.org/showcase/nasa/ bekende websites gemaakt met WordPress NASA.
+# bekende websites gemaakt met WordPress NASA.
+https://wordpress.org/showcase/nasa/ 
 
-https://wordpress.org/showcase/for-the-record-spotify/ bekende websites gemaakt met WordPress Spotify.
+# bekende websites gemaakt met WordPress Spotify.
+https://wordpress.org/showcase/for-the-record-spotify/ 
 
-https://wordpress.org/showcase/meta-newsroom/ bekende websites gemaakt met WordPress META Newsroom.
+# bekende websites gemaakt met WordPress META Newsroom.
+https://wordpress.org/showcase/meta-newsroom/ 
 
-https://hub.docker.com/_/wordpress voor de code die in de docker-compose.yml moet staan.
+# voor de code die in de docker-compose.yml moet staan.
+https://hub.docker.com/_/wordpress 
 
-https://www.ovhcloud.com/nl/learn/what-is-mongodb/  uitleg van wat is MongoDB, de voordelen van MongoDB en praktische toepassingen van MongoDB.
+# uitleg van wat is MongoDB, de voordelen van MongoDB en praktische toepassingen van MongoDB.
+https://www.ovhcloud.com/nl/learn/what-is-mongodb/ 
 
-https://www.tutorials24x7.com/devops/containerize-mongodb-and-mongo-express-using-docker-containers   de code voor mijn "docker-compose.yml" voor MongoDB.
+# de code voor mijn "docker-compose.yml" voor MongoDB.
+https://www.tutorials24x7.com/devops/containerize-mongodb-and-mongo-express-using-docker-containers   
 
-https://www.mongodb.com/docs/manual/tutorial/backup-and-restore-tools/ commando's voor de basisbeheersacties 
+# commando's voor de basisbeheersacties 
+https://www.mongodb.com/docs/manual/tutorial/backup-and-restore-tools/
 
-https://www.mongodb.com/resources/basics/scaling wat is schaalbaarheid van MongoDB
+# wat is schaalbaarheid van MongoDB
+https://www.mongodb.com/resources/basics/scaling 
