@@ -76,6 +76,8 @@ services:
 ```
 ![image](https://github.com/user-attachments/assets/3e186f37-f520-4168-8711-c7ccbcf62a03)
 
+### 2.1.7) Als je dan op "Inloggen" drukt dan kom je op je 'MongoDB' database hier kun je makkelijk verschillende databases opzetten, en de informatie terug vinden van eerder gemaakte databases indien je er eerder hebt gemaakt.
+![image](https://github.com/user-attachments/assets/5713823f-ed83-421f-b3c8-9e99cf8f586d)
 
 ## 2.2) Voorbeelden van Docker commando's voor het beheren van een "MongoDB" container.
 
