@@ -115,5 +115,7 @@ volumes:
 
 Databaseschaalbaarheid is het vermogen om de capaciteit van systeembronnen uit te breiden of te verkleinen om het veranderende gebruik van uw applicatie te ondersteunen. Dit kan zowel betrekking hebben op toenemend als afnemend gebruik van de applicatie.
 
-## 3.3) 
+## 3.3) Hoe gebruik je "Docker volumes"?
+
+### 3.3.1) Met het gebruik van 'Docker volumes' wordt je data altijd opgeslagen zelfs als je de container verwijdert of herstart.
 
