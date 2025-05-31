@@ -102,6 +102,18 @@ volumes:
 
 ## 3.1) Uitleg van basisbeheersacties zoals het maken van back-ups en schaalbaarheid.
 
-### 3.1.1) 
+### 3.1.1) Het maken van een back-up kan heel handig en reddend zijn, omdat je dan zeker weet dat je je bestanden niet kwijtgeraakt. Je moet er dan ook wel voor zorgen dat je deze steeds up-to-date houdt anders heb je hier natuurlijk weinig aan.
 
+### 3.1.2) Het eerste commando die je kunt gebruiken om een back-up te maken is: ```docker exec mongodb mongodump --username root --password example --authenticationDatabase admin --out /data/backup``` dit zal na het uitgevoerd te hebben alle data die je tot nu toe hebt opslagen in je back-up verzamelen.
+![image](https://github.com/user-attachments/assets/01052bac-5d96-41a1-84c5-b2dacc95676f)
+
+### 3.1.3) Het tweede commando zorgt ervoor dat de back-up binnen de container wordt gekopieerd en tussen je bestanden van je computer wordt geplaatst
+```docker cp mongodb:/data/backup ./mongodb-backup```.
+![image](https://github.com/user-attachments/assets/82dea191-0d58-4023-8398-813d1212b834)
+
+## 3.2) Korte uitleg over wat is de schaalbaarheid van MongoDB.
+
+Databaseschaalbaarheid is het vermogen om de capaciteit van systeembronnen uit te breiden of te verkleinen om het veranderende gebruik van uw applicatie te ondersteunen. Dit kan zowel betrekking hebben op toenemend als afnemend gebruik van de applicatie.
+
+## 3.3) 
 
