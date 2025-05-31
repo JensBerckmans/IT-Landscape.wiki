@@ -63,7 +63,7 @@ services:
     depends_on:
       - mongo
 ```
-### 2.1.4) Vervolgens als de 2 file's aangemaakt zijn en de code hierboven in de 'docker-compose.yml' staat, open je terug je terminal in "VS code" en typ je "docker-compose up -d" dan word er een 'Mongo' container aangemaakt en met "docker ps" kun je in je terminal ook zien of deze actief is. Je kunt ook zien of deze actief is als je in je browser "localhost:8081" opzoekt.
+### 2.1.4) Vervolgens als de 2 file's aangemaakt zijn en de code hierboven in de 'docker-compose.yml' staat, open je terug je terminal in "VS code" en typ je ```docker-compose up -d``` dan word er een 'Mongo' container aangemaakt en met ```docker ps``` kun je in je terminal ook zien of deze actief is. Je kunt ook zien of deze actief is als je in je browser "localhost:8081" opzoekt.
 ![image](https://github.com/user-attachments/assets/2a4ef212-c80e-4288-9bde-7a289213af9f)
 
 ### 2.1.5) Als je container actief zou moeten zijn en je deze opzoekt in je browser kom je eerst op dit scherm uit.
@@ -81,16 +81,16 @@ services:
 
 ## 2.2) Voorbeelden van Docker commando's voor het beheren van een "MongoDB" container.
 
-### 2.2.1) Het eerste commando is "docker-compose up -d". Als je dit commando uitvoert in de terminal onder je "docker-compose.yml" file dan creëert dit een 'Mongo' container in je Docker Desktop.
+### 2.2.1) Het eerste commando is ```docker-compose up -d```. Als je dit commando uitvoert in de terminal onder je "docker-compose.yml" file dan creëert dit een 'Mongo' container in je Docker Desktop.
 ![image](https://github.com/user-attachments/assets/a0a225ec-0cd3-42da-a81b-99e87d4054ed)
 
-### 2.2.2) Het tweede commando is "docker ps". Dit commando kun je in je terminal van je computer uitvoeren dit toont alle actieve containers, en met "docker ps -a" toont het elke container zowel de actieve als de gestopte.
+### 2.2.2) Het tweede commando is ```docker ps```. Dit commando kun je in je terminal van je computer uitvoeren dit toont alle actieve containers, en met ```docker ps -a``` toont het elke container zowel de actieve als de gestopte.
 ![image](https://github.com/user-attachments/assets/00b5190d-5029-4bc0-8901-3b55c975df00)
 
-### 2.2.3) Het derde commando is "docker logs <NAME_Container>". Dit commando toont alle logs van de container waarvan je de logs wilt zien.
+### 2.2.3) Het derde commando is ```docker logs <NAME_Container>```. Dit commando toont alle logs van de container waarvan je de logs wilt zien.
 ![image](https://github.com/user-attachments/assets/f1181017-978b-45f1-9a2e-ef11ae288c1a)
 
-### 2.2.4) Het vierde commando is "docker start <NAME_Container>. Dit commando start een eerder gestopte container, en een variant hiervan is      "docker stop <NAME_Container>".
+### 2.2.4) Het vierde commando is ```docker start <NAME_Container>```. Dit commando start een eerder gestopte container, en een variant hiervan is      ```docker stop <NAME_Container>```.
 
 # 3) Beheer van een MongoDB
 
