@@ -67,6 +67,14 @@ services:
 ![image](https://github.com/user-attachments/assets/2a4ef212-c80e-4288-9bde-7a289213af9f)
 
 ### 2.1.5) Als je container actief zou moeten zijn en je deze opzoekt in je browser kom je eerst op dit scherm uit.
+![image](https://github.com/user-attachments/assets/e72e8b78-e515-48dd-bf75-e240008c3285)
+
+### 2.1.6) Hier vul je de gebruikersnaam en het wachtwoord in dat je in je code hebt gezet onder deze namen.:
+```
+      ME_CONFIG_BASICAUTH_USERNAME: root
+      ME_CONFIG_BASICAUTH_PASSWORD: example
+```
+![image](https://github.com/user-attachments/assets/3e186f37-f520-4168-8711-c7ccbcf62a03)
 
 
 ## 2.2) Voorbeelden van Docker commando's voor het beheren van een "MongoDB" container.
