@@ -2,7 +2,6 @@
 
 Docker is een platform waarmee je makkelijk apps kunt bouwen, draaien en verplaatsen in zogenaamde 'containers'. Deze containers zorgen ervoor dat een app altijd hetzelfde werkt, ongeacht op welke computer of server je hem gebruikt. Ze bevatten alles wat de app nodig heeft en draaien los van elkaar, alsof het kleine, zelfstandige mini-computers zijn. Daardoor zijn ze makkelijk te starten, stoppen of vervangen zonder dat andere onderdelen last hebben. Elke container doet meestal één taak, zoals een database draaien of een webapp hosten, en je kunt ze met elkaar verbinden en eenvoudig opschalen.
 
----
 
 # 1.1) Voordelen van Docker:
 - Je project werkt bij iedereen hetzelfde, of je het nu op je eigen laptop of op een server draait of bij iemand anders.
@@ -13,12 +12,13 @@ Docker is een platform waarmee je makkelijk apps kunt bouwen, draaien en verplaa
 
 - Handig als je in een groep/team werkt, want iedereen kan makkelijk met exact dezelfde setup werken.
 
+---
 
 # 2) Installatie-instructies:
 
 ### 2.1) Installeer Docker op je computer dit kun je doen bij het volgen van deze link: https://www.docker.com/products/docker-desktop/ en vervolgens druk je op de knop: "Download Docker Desktop".
 ![image](https://github.com/user-attachments/assets/b9538bff-d14b-4648-9f2f-94adca958790)
-
+---
 ### 2.2) En als je over die knop beweegt met je muis krijg je volgende drop down te zien en hier moet je de versie aanduiden dat het best bij jouw computer past.
 ![Schermafbeelding 2025-05-20 192033](https://github.com/user-attachments/assets/6a316b9b-21c3-4d28-b3ea-8c27d2b89663)
 
