@@ -47,6 +47,8 @@ services:
       MONGO_INITDB_ROOT_PASSWORD: example
     ports:
       - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
 
   mongo-express:
     image: mongo-express
@@ -62,6 +64,10 @@ services:
       ME_CONFIG_BASICAUTH_PASSWORD: example
     depends_on:
       - mongo
+
+volumes:
+  mongo_data:
+
 ```
 ### 2.1.4) Vervolgens als de 2 file's aangemaakt zijn en de code hierboven in de 'docker-compose.yml' staat, open je terug je terminal in "VS code" en typ je ```docker-compose up -d``` dan word er een 'Mongo' container aangemaakt en met ```docker ps``` kun je in je terminal ook zien of deze actief is. Je kunt ook zien of deze actief is als je in je browser "localhost:8081" opzoekt.
 ![image](https://github.com/user-attachments/assets/2a4ef212-c80e-4288-9bde-7a289213af9f)
