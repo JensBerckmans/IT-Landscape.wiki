@@ -29,3 +29,5 @@ https://www.ovhcloud.com/nl/learn/what-is-mongodb/  uitleg van wat is MongoDB, d
 https://www.tutorials24x7.com/devops/containerize-mongodb-and-mongo-express-using-docker-containers   de code voor mijn "docker-compose.yml" voor MongoDB.
 
 https://www.mongodb.com/docs/manual/tutorial/backup-and-restore-tools/ commando's voor de basisbeheersacties 
+
+https://www.mongodb.com/resources/basics/scaling wat is schaalbaarheid van MongoDB
