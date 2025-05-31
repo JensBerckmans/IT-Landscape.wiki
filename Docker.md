@@ -2,6 +2,7 @@
 
 Docker is een platform waarmee je makkelijk apps kunt bouwen, draaien en verplaatsen in zogenaamde 'containers'. Deze containers zorgen ervoor dat een app altijd hetzelfde werkt, ongeacht op welke computer of server je hem gebruikt. Ze bevatten alles wat de app nodig heeft en draaien los van elkaar, alsof het kleine, zelfstandige mini-computers zijn. Daardoor zijn ze makkelijk te starten, stoppen of vervangen zonder dat andere onderdelen last hebben. Elke container doet meestal één taak, zoals een database draaien of een webapp hosten, en je kunt ze met elkaar verbinden en eenvoudig opschalen.
 
+---
 
 # 1.1) Voordelen van Docker:
 - Je project werkt bij iedereen hetzelfde, of je het nu op je eigen laptop of op een server draait of bij iemand anders.
