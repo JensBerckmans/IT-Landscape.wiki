@@ -30,13 +30,13 @@ In plaats van tabellen en rijen te gebruiken zoals traditionele relationele data
 
 ### 2.1.1) Als eerst zorg je ervoor dat "Docker Desktop" is geïnstalleerd op je computer, normaal zou dit al gebeurd moeten zijn als je de vorige stappen ook hebt ondergaan.
 
-### 2.1.2) Daarna maak je terug een nieuw mapje aan in tussen je bestanden deze noem je bijvoorbeeld 'MongoDB'.
+### 2.1.2) Daarna maak je terug een nieuw mapje aan tussen je bestanden deze noem je bijvoorbeeld 'MongoDB'.
 ![image](https://github.com/user-attachments/assets/a76f7e14-5f64-4782-81ae-03a75fbaa453)
 
 ### 2.1.3) Als er een mapje is aangemaakt open je deze in je "VS code" je maakt er een 'index.html' file en een 'docker-compose.yml' file in en zet dan volgende code daarin.
 
 ```
-version: "3.8"
+version: "28.1.1"
 
 services:
   mongo:
@@ -58,12 +58,16 @@ services:
       ME_CONFIG_MONGODB_ADMINUSERNAME: root
       ME_CONFIG_MONGODB_ADMINPASSWORD: example
       ME_CONFIG_MONGODB_SERVER: mongo
+      ME_CONFIG_BASICAUTH_USERNAME: root
+      ME_CONFIG_BASICAUTH_PASSWORD: example
     depends_on:
       - mongo
 ```
-### 2.1.4) Vervolgens als de 2 file's aangemaakt zijn en de code hierboven in de 'docker-compose.yml' staat, open je terug je terminal in "VS code" en typ je "docker-compose up -d" dan word er een 'Mongo' container aangemaakt en met "docker ps" kun je in je terminal ook zien of deze actief is.
-![image](https://github.com/user-attachments/assets/36367d9a-ce36-454a-9598-38039924e5d9)
+### 2.1.4) Vervolgens als de 2 file's aangemaakt zijn en de code hierboven in de 'docker-compose.yml' staat, open je terug je terminal in "VS code" en typ je "docker-compose up -d" dan word er een 'Mongo' container aangemaakt en met "docker ps" kun je in je terminal ook zien of deze actief is. Je kunt ook zien of deze actief is als je in je browser "localhost:8081" opzoekt.
 ![image](https://github.com/user-attachments/assets/2a4ef212-c80e-4288-9bde-7a289213af9f)
+
+### 2.1.5) Als je container actief zou moeten zijn en je deze opzoekt in je browser kom je eerst op dit scherm uit.
+
 
 ## 2.2) Voorbeelden van Docker commando's voor het beheren van een "MongoDB" container.
 
