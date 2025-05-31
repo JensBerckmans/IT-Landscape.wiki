@@ -18,7 +18,9 @@ Docker is een platform waarmee je makkelijk apps kunt bouwen, draaien en verplaa
 
 ### 2.1) Installeer Docker op je computer dit kun je doen bij het volgen van deze link: https://www.docker.com/products/docker-desktop/ en vervolgens druk je op de knop: "Download Docker Desktop".
 ![image](https://github.com/user-attachments/assets/b9538bff-d14b-4648-9f2f-94adca958790)
+
 ---
+
 ### 2.2) En als je over die knop beweegt met je muis krijg je volgende drop down te zien en hier moet je de versie aanduiden dat het best bij jouw computer past.
 ![Schermafbeelding 2025-05-20 192033](https://github.com/user-attachments/assets/6a316b9b-21c3-4d28-b3ea-8c27d2b89663)
 
