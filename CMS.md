@@ -80,7 +80,7 @@ volumes:
 
 ---
 
-3.1.4) Moest het zijn dat je een foutmelding krijgt in je terminal, dan kan dit liggen omdat je niet de juiste versie in je code hebt gebruikt van je docker-compse.yml file, Helemaal vanboven kun je die terugvinden. Om te zien welke versie van Docker Desktop je hebt open je terug een gewone 'CMD' terminal op je computer. Dit doe je door: "Windows knop + r" in te drukken en in het kleine venstertje 'CMD' te typen daarna druk je op enter en krijg je je terminal te zien als volgt typ je daarin ```docker-compose --version```.
+### 3.1.4) Moest het zijn dat je een foutmelding krijgt in je terminal, dan kan dit liggen omdat je niet de juiste versie in je code hebt gebruikt van je docker-compse.yml file, Helemaal vanboven kun je die terugvinden. Om te zien welke versie van Docker Desktop je hebt open je terug een gewone 'CMD' terminal op je computer. Dit doe je door: "Windows knop + r" in te drukken en in het kleine venstertje 'CMD' te typen daarna druk je op enter en krijg je je terminal te zien als volgt typ je daarin ```docker-compose --version```.
 ![image](https://github.com/user-attachments/assets/fb67fb64-c9b8-4504-820f-09d1f9ce1c88)
 
 ---
