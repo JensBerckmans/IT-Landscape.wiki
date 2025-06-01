@@ -18,3 +18,4 @@ Het gebruik van een CI/CD pipeline is een belangrijk onderdeel van DevOps automa
 
 - **Betere samenwerking:** CI/CD pipelines bevorderen de samenwerking binnen teams doordat iedereen werkt aan een gedeelde codebase en directe feedback krijgt over de impact van hun werk.
 
+# 3) 
