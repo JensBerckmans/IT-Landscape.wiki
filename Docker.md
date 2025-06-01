@@ -16,6 +16,8 @@ Docker is een platform waarmee je makkelijk apps kunt bouwen, draaien en verplaa
 
 De eerste productieversie (1.0) is beschikbaar gesteld op 16 oktober 2014.
 
+---
+
 # 2) Installatie-instructies:
 
 ### 2.1) Installeer Docker op je computer dit kun je doen bij het volgen van deze link: https://www.docker.com/products/docker-desktop/ en vervolgens druk je op de knop: "Download Docker Desktop".
