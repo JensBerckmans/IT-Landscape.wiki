@@ -87,6 +87,7 @@ volumes:
 
 ### 3.1.5) Om te controleren of hij echt draaiende is kun je in je Docker Desktop gaan kijken of er een container actief is. Je kunt ook kijken of hij actief is door gewoon op Google je localhost:8080 op te zoeken.
 ![image](https://github.com/user-attachments/assets/fc209f04-94a0-4262-ba5a-ef63a3870614)
+
 ![image](https://github.com/user-attachments/assets/78aefc42-a368-4bc8-83e4-7f17e9fe77fb)
 
 ### 3.1.6) Als je je localhost op Google opzoekt dan krijg je dit scherm te zien zoals op de foto hieronder. Daar selecteer je de taal die wenst te gebruiken/zien in je interface en druk je daarna op doorgaan.
