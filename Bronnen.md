@@ -48,3 +48,6 @@ https://www.mongodb.com/docs/manual/tutorial/backup-and-restore-tools/
 
 # wat is schaalbaarheid van MongoDB
 https://www.mongodb.com/resources/basics/scaling 
+
+# wat is CI/CD en de voordelen ervan
+https://workingtalent.nl/ci-cd-pipelines-in-devops
