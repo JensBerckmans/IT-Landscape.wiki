@@ -90,3 +90,8 @@ https://www.mongodb.com/resources/basics/scaling
 
 # Wat is CI/CD en de voordelen ervan.
 https://workingtalent.nl/ci-cd-pipelines-in-devops
+
+---
+
+# Het opzetten van een CI/CD pipeline.
+https://www.youtube.com/watch?v=euEkYEFCrI8
